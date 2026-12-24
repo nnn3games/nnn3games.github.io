@@ -16,6 +16,8 @@
 | ゲーム | 内容 | 状態 |
 |---|---|---|
 | [HellSlave](https://github.com/nnn3games/hellslave-jp-patch) | フランス語用テキスト（INI 4本）を日本語に翻訳（フランス語枠を利用） | 公開中 |
+| [Hand of Fate: Hordes](https://github.com/nnn3games/hand-of-fate-hordes-jp-patch) | 全テキスト 8,851 件を日本語化（日本語を言語として選択可能） | 公開中 |
+| [Tower Tactics II](https://github.com/nnn3games/tower-tactics-2-jp-patch) | 全 1,884 キーを日本語化（中国語枠を利用） | 公開中 |
 
 ## 注意
 
