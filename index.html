@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>非公式日本語化パッチ置き場</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+    line-height: 1.7; margin: 0; padding: 0 1rem 3rem;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 1.6rem; margin: 2rem 0 0.5rem; }
+  h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
+  .policy {
+    border: 1px solid #8886; border-radius: 8px; padding: 0.8rem 1rem; margin: 1rem 0;
+  }
+  .policy p { margin: 0.3rem 0; }
+  .cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+  .card {
+    border: 1px solid #8886; border-radius: 8px; padding: 1rem 1.1rem;
+  }
+  .card h3 { margin: 0 0 0.4rem; font-size: 1.1rem; }
+  .card p { margin: 0.3rem 0 0.8rem; }
+  .card a { margin-right: 1rem; }
+  footer { margin-top: 3rem; font-size: 0.9rem; opacity: 0.8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>非公式日本語化パッチ置き場</h1>
+  <p>個人が趣味で作った、ゲームの非公式日本語化パッチ（ファン翻訳）を置いている場所です。</p>
+
+  <div class="policy">
+    <p><strong>非公式のファン作品です。</strong>各ゲームの開発元・販売元とは一切関係ありません。</p>
+    <p><strong>無料です。</strong>商業目的の配布ではありません。</p>
+    <p><strong>ゲーム本体のファイルは含まれていません。</strong>配布物は「翻訳データ＋適用用パッチャー＋導入ガイド」だけです。適用には、正規に購入したゲーム本体が別途必要です。</p>
+    <p><strong>権利者の方へ：</strong>問題がある場合はご連絡ください。確認のうえ、速やかに該当ファイルを削除します。</p>
+  </div>
+
+  <h2>ゲーム一覧</h2>
+  <p>各ゲームのパッチは、ゲームごとのリポジトリで配布しています。カードの「導入ガイド」「ダウンロード」から、そのゲームのページへ移動します。</p>
+  <div class="cards">
+    <!--
+      公開済みゲームのカードだけをここに入れる（2026-12-14 方針）。
+      未公開ゲームの「準備中」カードは出さない（期待を持たせてしまうため）。
+      カードの雛形は手元の CARDS.md にある。公開するたびに1枚足す。
+    -->
+    <div class="card">
+      <h3>HellSlave</h3>
+      <p>フランス語用テキスト（INI 4本）を日本語に翻訳したもの。言語設定でフランス語を選ぶと日本語で表示されます。</p>
+      <a href="https://github.com/nnn3games/hellslave-jp-patch">導入ガイド</a>
+      <a href="https://github.com/nnn3games/hellslave-jp-patch/releases/latest/download/hellslave_jp_ini.zip">ダウンロード</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>パッチの適用は自己責任でお願いします（どのパッチも、元に戻す手順を用意しています）。ゲーム本体がアップデートされると、パッチが外れる場合があります。使えなくなった場合も、修正版を出すかどうかは未定です。</p>
+  </footer>
+</main>
+</body>
+</html>
